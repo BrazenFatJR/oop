@@ -1,0 +1,14 @@
+/Users/timon/Downloads/BrazenFatJR-master/src/Lab1/obj/Debug/net9.0/Lab1.csproj.AssemblyReference.cache
+/Users/timon/Downloads/BrazenFatJR-master/src/Lab1/obj/Debug/net9.0/Lab1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/timon/Downloads/BrazenFatJR-master/src/Lab1/obj/Debug/net9.0/Lab1.AssemblyInfoInputs.cache
+/Users/timon/Downloads/BrazenFatJR-master/src/Lab1/obj/Debug/net9.0/Lab1.AssemblyInfo.cs
+/Users/timon/Downloads/BrazenFatJR-master/src/Lab1/obj/Debug/net9.0/Lab1.csproj.CoreCompileInputs.cache
+/Users/timon/Downloads/BrazenFatJR-master/src/Lab1/obj/Debug/net9.0/Lab1.xml
+/Users/timon/Downloads/BrazenFatJR-master/src/Lab1/bin/Debug/net9.0/Lab1.deps.json
+/Users/timon/Downloads/BrazenFatJR-master/src/Lab1/bin/Debug/net9.0/Lab1.dll
+/Users/timon/Downloads/BrazenFatJR-master/src/Lab1/bin/Debug/net9.0/Lab1.pdb
+/Users/timon/Downloads/BrazenFatJR-master/src/Lab1/bin/Debug/net9.0/Lab1.xml
+/Users/timon/Downloads/BrazenFatJR-master/src/Lab1/obj/Debug/net9.0/Lab1.dll
+/Users/timon/Downloads/BrazenFatJR-master/src/Lab1/obj/Debug/net9.0/refint/Lab1.dll
+/Users/timon/Downloads/BrazenFatJR-master/src/Lab1/obj/Debug/net9.0/Lab1.pdb
+/Users/timon/Downloads/BrazenFatJR-master/src/Lab1/obj/Debug/net9.0/ref/Lab1.dll
